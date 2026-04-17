@@ -8,9 +8,18 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        display: ["var(--font-cormorant)", "Georgia", "serif"],
+        body: ["var(--font-dm-sans)", "system-ui", "sans-serif"],
+      },
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        ink: "#1a1a1a",
+        paper: "#f9f7f4",
+        accent: "#c8a96e",
+      },
+      letterSpacing: {
+        widest2: "0.25em",
+        widest3: "0.35em",
       },
     },
   },
