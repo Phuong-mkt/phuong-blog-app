@@ -39,9 +39,8 @@ export default function ContactPage() {
 
       <section className="pt-40 pb-16 px-8 max-w-4xl mx-auto">
         <div className="flex flex-col items-center text-center gap-4 mb-16">
-          <span className="roman-marker">IV</span>
           <h1 className="font-body text-xs tracking-widest3 uppercase">Contact</h1>
-          <p className="font-display italic text-ink/50 text-lg mt-2">
+          <p className="font-display italic text-ink/50 text-[clamp(1.2rem,3vw,1.8rem)] mt-2">
             Say hello, ask a question, or share what you&apos;re working on.
           </p>
         </div>

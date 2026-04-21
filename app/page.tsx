@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
@@ -28,26 +29,35 @@ export default function Home() {
     <div className="min-h-screen bg-paper text-ink">
       <Nav />
 
-      {/* Hero */}
-      <section className="pt-40 pb-24 px-8 max-w-4xl mx-auto">
-        <div className="flex flex-col items-center text-center gap-6">
-          <p className="font-body text-xs tracking-widest3 uppercase text-ink/40">
-            Marketing &amp; Business in Technology
+      {/* Hero — full-bleed image background */}
+      <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+        <Image
+          src="/images/b8321b49da62903842534fc566e8031d.jpg"
+          alt="Hero background"
+          fill
+          priority
+          className="object-cover object-center"
+        />
+        {/* Dark overlay */}
+        <div className="absolute inset-0 bg-ink/55" />
+        {/* Content */}
+        <div className="relative z-10 flex flex-col items-center text-center gap-6 px-8 max-w-4xl mx-auto">
+          <p className="font-body text-xs tracking-widest3 uppercase text-white/50">
+            Work &amp; Growth Insights — Sharing &amp; Discussing
           </p>
-          <h1 className="font-display text-[clamp(4rem,12vw,9rem)] leading-none tracking-tight font-light">
+          <h1 className="font-display text-[clamp(4.8rem,14.4vw,10.8rem)] leading-none tracking-tight font-light text-white">
             Phuong Vu
           </h1>
-          <p className="font-display italic text-[clamp(1rem,2.5vw,1.5rem)] text-ink/60 max-w-lg leading-relaxed">
-            Perspectives from inside the industry — on markets, decisions, and the humans behind them.
+          <p className="font-display italic text-[clamp(1.2rem,3vw,1.8rem)] text-white/70 max-w-lg leading-relaxed">
+            &ldquo;The important thing is not to stop questioning. Curiosity has its own reason for existing.&rdquo;
+            <span className="block mt-3 text-white/40 text-sm tracking-widest not-italic font-body uppercase">— Albert Einstein</span>
           </p>
         </div>
-        <div className="mt-16 border-t border-ink/10" />
       </section>
 
-      {/* Section I — Writing */}
-      <section className="px-8 max-w-4xl mx-auto pb-32">
+      {/* Selected Writing */}
+      <section className="px-8 max-w-4xl mx-auto py-24">
         <div className="flex flex-col items-center mb-12 gap-2">
-          <span className="roman-marker">I</span>
           <h2 className="font-body text-xs tracking-widest3 uppercase">Selected Writing</h2>
         </div>
 
@@ -85,21 +95,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Section II — About */}
+      {/* About */}
       <section className="px-8 max-w-4xl mx-auto pb-32">
         <div className="border-t border-ink/10 pt-16">
           <div className="flex flex-col items-center mb-12 gap-2">
-            <span className="roman-marker">II</span>
             <h2 className="font-body text-xs tracking-widest3 uppercase">About</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
             <div className="space-y-6">
               <p className="font-display text-[clamp(1.2rem,2.5vw,1.6rem)] font-light leading-relaxed">
-                I work at the intersection of technology and market strategy — helping companies understand who they&apos;re actually selling to, and why it matters.
+                I&apos;ve been in marketing, communications, and PR since 2015 — working across different industries, business models, and cultures along the way.
               </p>
               <p className="font-body text-sm text-ink/60 leading-relaxed">
-                This blog is where I think out loud: about positioning, about the gap between product and market, about what I&apos;ve read and what I&apos;ve lived. Everything here is filtered through real experience, not theory.
+                Right now I&apos;m in the interior design industry in the UK. Each new context has taught me something the previous one didn&apos;t — and I&apos;ve come to enjoy that kind of change.
               </p>
               <Link
                 href="/about"
@@ -109,8 +118,13 @@ export default function Home() {
               </Link>
             </div>
 
-            <div className="aspect-[4/5] bg-ink/5 flex items-center justify-center">
-              <span className="font-display italic text-ink/20 text-sm">Photo coming soon</span>
+            <div className="relative aspect-[4/5] overflow-hidden">
+              <Image
+                src="/images/72dca531dd94e02b68a1989db9f7b999.png"
+                alt="Perspective — a figure facing the world"
+                fill
+                className="object-cover object-center"
+              />
             </div>
           </div>
         </div>

@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="max-w-4xl mx-auto flex flex-col items-center gap-4">
         <p className="font-display text-lg tracking-widest uppercase">Phuong Vu</p>
         <p className="font-body text-xs tracking-widest uppercase text-ink/40">
-          Marketing &amp; Business in Technology
+          Work &amp; Growth Insights — Sharing &amp; Discussing
         </p>
         <div className="flex gap-6 mt-2">
           {[
